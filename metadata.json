@@ -1,0 +1,6 @@
+{
+  "name": "FoodHive-Oxyzen",
+  "description": "Contactless digital menu and ordering experience for FoodHive-Oxyzen at M Jahangir Center, Oxygen Moor, Chattogram.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
